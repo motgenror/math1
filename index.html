@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Cartesian Plane</title>
+        <link rel="stylesheet" href="style.css" />
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <div id="controls" aria-label="Plot controls">
+            <label for="plot-step">Step</label>
+            <input
+                id="plot-step"
+                type="number"
+                min="0.000001"
+                step="0.1"
+                value="1.0"
+                inputmode="decimal"
+            />
+
+            <label for="plot-preset">Preset</label>
+            <select id="plot-preset">
+                <option value="">Custom expression</option>
+            </select>
+
+            <label for="plot-expression">y = f(x)</label>
+            <input
+                id="plot-expression"
+                type="text"
+                value="x"
+                spellcheck="false"
+                autocomplete="off"
+            />
+
+            <p id="plot-error" role="status" aria-live="polite"></p>
+        </div>
+
+        <canvas id="plane" aria-label="Cartesian plane"></canvas>
+    </body>
+</html>
